@@ -1,0 +1,8 @@
+
+version: '3'
+services:
+  multi-agent-system:
+    build: .
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - SERPAPI_API_KEY=${SERPAPI_API_KEY}
